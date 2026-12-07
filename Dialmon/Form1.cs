@@ -21,6 +21,7 @@ namespace Dialmon
         ConnectionsView _connectionView;
         SpeedChart _speedChart;
 
+
         public Form1(Adapters aEngine, Connections cEngine)
         {
             _aEngine = aEngine;
